@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Embedded Technologies Practice</title>
+  <style>
+    body {
+      max-width: 780px;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+    iframe {
+      border: 1px solid #888;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <h1>Day 2: Embedded Technologies</h1>
+  <p>Testing how <code>&lt;iframe&gt;</code>, <code>&lt;object&gt;</code>, and <code>&lt;embed&gt;</code> work in HTML.</p>
+
+  <hr>
+
+  <!-- 1. iframe embedding a local page -->
+  <h2>1. Using &lt;iframe&gt; (Local HTML Page Preview)</h2>
+  <p>Embedding my SVG practice page inside an iframe:</p>
+  <iframe src="03-vector-graphics.html" title="Vector Graphics Page Preview" width="700" height="280" loading="lazy">
+    Your browser does not support iframes.
+  </iframe>
+
+  <hr>
+
+  <!-- 2. iframe embedding OpenStreetMap -->
+  <h2>2. Using &lt;iframe&gt; (Map Embed)</h2>
+  <p>Sample OpenStreetMap embed (needs internet to load tiles):</p>
+  <iframe
+    title="Jaipur Map"
+    width="600"
+    height="260"
+    loading="lazy"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=75.75%2C26.88%2C75.85%2C26.95&amp;layer=mapnik">
+  </iframe>
+
+  <hr>
+
+  <!-- 3. object tag -->
+  <h2>3. Using &lt;object&gt;</h2>
+  <p>The <code>&lt;object&gt;</code> tag can embed external graphics or PDFs and allows fallback text inside it:</p>
+  <object data="sample-badge.svg" type="image/svg+xml" width="320" height="100">
+    Could not load the SVG badge. <a href="sample-badge.svg">Open file directly</a>.
+  </object>
+
+  <hr>
+
+  <!-- 4. embed tag -->
+  <h2>4. Using &lt;embed&gt;</h2>
+  <p>The <code>&lt;embed&gt;</code> tag is a self-closing tag used for embedding media or external resources:</p>
+  <embed src="sample-badge.svg" type="image/svg+xml" width="320" height="100">
+</body>
+</html>

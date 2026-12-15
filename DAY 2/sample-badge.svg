@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100">
+  <rect x="4" y="4" width="312" height="92" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <circle cx="48" cy="50" r="24" fill="#38bdf8"/>
+  <text x="90" y="46" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">HTML Day 2</text>
+  <text x="90" y="70" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Embedded SVG Demo</text>
+</svg>

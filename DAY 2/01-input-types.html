@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Input Types Practice</title>
+  <style>
+    body {
+      max-width: 650px;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    fieldset {
+      margin-bottom: 16px;
+      padding: 12px 16px;
+    }
+    .row {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Day 2: Input Types Playground</h1>
+  <p>Trying out different HTML form input types and controls from MDN.</p>
+
+  <form action="#" method="get">
+    <!-- text based inputs -->
+    <fieldset>
+      <legend>Basic Text &amp; Contact Inputs</legend>
+
+      <div class="row">
+        <label for="username">Name (text):</label>
+        <input type="text" id="username" name="username" placeholder="Enter your name">
+      </div>
+
+      <div class="row">
+        <label for="userpass">Password:</label>
+        <input type="password" id="userpass" name="userpass" placeholder="Secret password">
+      </div>
+
+      <div class="row">
+        <label for="useremail">Email:</label>
+        <input type="email" id="useremail" name="useremail" placeholder="you@gmail.com">
+      </div>
+
+      <div class="row">
+        <label for="phone">Phone (tel):</label>
+        <input type="tel" id="phone" name="phone" placeholder="9876543210">
+      </div>
+
+      <div class="row">
+        <label for="portfolio">Website (url):</label>
+        <input type="url" id="portfolio" name="portfolio" placeholder="https://example.com">
+      </div>
+
+      <div class="row">
+        <label for="searchbox">Search:</label>
+        <input type="search" id="searchbox" name="q" placeholder="Search tags...">
+      </div>
+    </fieldset>
+
+    <!-- numbers, dates, and pickers -->
+    <fieldset>
+      <legend>Numbers, Date, Color &amp; Range</legend>
+
+      <div class="row">
+        <label for="age">Age (number):</label>
+        <input type="number" id="age" name="age" value="20">
+      </div>
+
+      <div class="row">
+        <label for="bday">Date of Birth:</label>
+        <input type="date" id="bday" name="bday">
+      </div>
+
+      <div class="row">
+        <label for="alarm">Preferred Time:</label>
+        <input type="time" id="alarm" name="alarm">
+      </div>
+
+      <div class="row">
+        <label for="favcolor">Pick a Color:</label>
+        <input type="color" id="favcolor" name="favcolor" value="#3b82f6">
+      </div>
+
+      <div class="row">
+        <label for="volume">Volume / Skill (range 1 to 10):</label>
+        <input type="range" id="volume" name="volume" min="1" max="10" value="6">
+      </div>
+
+      <div class="row">
+        <label for="resume">Upload File:</label>
+        <input type="file" id="resume" name="resume">
+      </div>
+    </fieldset>
+
+    <!-- radio, checkbox, select, datalist, textarea -->
+    <fieldset>
+      <legend>Choices &amp; Textarea</legend>
+
+      <div class="row">
+        <span>Mode:</span>
+        <input type="radio" id="online" name="mode" value="online" checked>
+        <label for="online">Online</label>
+        <input type="radio" id="offline" name="mode" value="offline">
+        <label for="offline">Offline</label>
+      </div>
+
+      <div class="row">
+        <span>Skills:</span>
+        <input type="checkbox" id="html" name="skills" value="html" checked>
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="js" name="skills" value="js">
+        <label for="js">JS</label>
+      </div>
+
+      <div class="row">
+        <label for="city">City (select):</label>
+        <select id="city" name="city">
+          <option value="">-- Choose City --</option>
+          <option value="jaipur">Jaipur</option>
+          <option value="delhi">Delhi</option>
+          <option value="pune">Pune</option>
+          <option value="bangalore">Bangalore</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label for="browser">Browser (datalist):</label>
+        <input list="browsers" id="browser" name="browser" placeholder="Type or select">
+        <datalist id="browsers">
+          <option value="Chrome">
+          <option value="Firefox">
+          <option value="Edge">
+          <option value="Brave">
+        </datalist>
+      </div>
+
+      <div class="row">
+        <label for="bio">About You:</label><br>
+        <textarea id="bio" name="bio" rows="3" cols="40" placeholder="Write something short..."></textarea>
+      </div>
+    </fieldset>
+
+    <!-- hidden input + buttons -->
+    <input type="hidden" name="day" value="day2">
+    <input type="submit" value="Submit Form">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form with Validation Attributes</title>
+  <style>
+    body {
+      max-width: 600px;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+    form {
+      border: 1px solid #ccc;
+      padding: 16px 20px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+    small {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tech Fest Registration Form</h1>
+  <p>Testing built-in HTML5 form validation attributes without writing any JavaScript.</p>
+
+  <form action="#" method="post">
+    <!-- required + minlength + maxlength -->
+    <div class="field">
+      <label for="fullname">Full Name *</label>
+      <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="30" placeholder="Min 3 characters" autocomplete="name">
+    </div>
+
+    <!-- required + email validation -->
+    <div class="field">
+      <label for="email">College Email *</label>
+      <input type="email" id="email" name="email" required placeholder="name@college.edu">
+    </div>
+
+    <!-- pattern validation with title hint -->
+    <div class="field">
+      <label for="rollno">Roll Number * (e.g. CS101)</label>
+      <input type="text" id="rollno" name="rollno" required pattern="[A-Za-z]{2}[0-9]{3}" title="2 letters followed by 3 digits, like CS101" placeholder="CS101">
+    </div>
+
+    <!-- phone pattern -->
+    <div class="field">
+      <label for="mobile">Mobile Number (10 digits) *</label>
+      <input type="tel" id="mobile" name="mobile" required pattern="[0-9]{10}" title="Enter exactly 10 digits" placeholder="9876543210">
+    </div>
+
+    <!-- min, max, step -->
+    <div class="field">
+      <label for="teamsize">Team Members (1 to 4) *</label>
+      <input type="number" id="teamsize" name="teamsize" required min="1" max="4" step="1" value="2">
+    </div>
+
+    <!-- min and max on date -->
+    <div class="field">
+      <label for="slot">Preferred Demo Date *</label>
+      <input type="date" id="slot" name="slot" required min="2026-12-16" max="2026-12-30">
+      <small>Available between 16 Dec and 30 Dec 2026.</small>
+    </div>
+
+    <!-- readonly and disabled examples -->
+    <div class="field">
+      <label for="event">Event Name (readonly)</label>
+      <input type="text" id="event" name="event" value="Web Dev Hackathon 2026" readonly>
+    </div>
+
+    <div class="field">
+      <label for="coupon">Early Bird Code (disabled)</label>
+      <input type="text" id="coupon" name="coupon" value="EXPIRED50" disabled>
+    </div>
+
+    <!-- required checkbox -->
+    <div class="field">
+      <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree" style="display: inline; font-weight: normal;">
+        I confirm that the above details are correct. *
+      </label>
+    </div>
+
+    <button type="submit">Register Now</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>
