@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Colors &amp; Backgrounds</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 20px auto;
+      line-height: 1.5;
+    }
+
+    .swatch {
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* named color */
+    .named {
+      background-color: steelblue;
+    }
+
+    /* hex color */
+    .hex {
+      background-color: #e11d48;
+    }
+
+    /* rgb color */
+    .rgb {
+      background-color: rgb(22, 163, 74);
+    }
+
+    /* rgba with alpha transparency */
+    .rgba {
+      background-color: rgba(37, 99, 235, 0.25);
+      color: #111;
+    }
+
+    /* hsl color (hue, saturation, lightness) */
+    .hsl {
+      background-color: hsl(270, 65%, 45%);
+    }
+
+    /* simple gradient background */
+    .gradient-box {
+      padding: 18px;
+      color: white;
+      border-radius: 8px;
+      background: linear-gradient(to right, #f97316, #ec4899);
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Colors &amp; Backgrounds</h1>
+  <p>Trying out different ways to write colors in CSS.</p>
+
+  <div class="swatch named">1. Named color: <code>steelblue</code></div>
+  <div class="swatch hex">2. Hex code: <code>#e11d48</code></div>
+  <div class="swatch rgb">3. RGB: <code>rgb(22, 163, 74)</code></div>
+  <div class="swatch rgba">4. RGBA (transparent): <code>rgba(37, 99, 235, 0.25)</code></div>
+  <div class="swatch hsl">5. HSL: <code>hsl(270, 65%, 45%)</code></div>
+
+  <h2>Gradient Box</h2>
+  <div class="gradient-box">
+    <strong>Linear Gradient:</strong> <code>linear-gradient(to right, #f97316, #ec4899)</code>
+  </div>
+</body>
+</html>

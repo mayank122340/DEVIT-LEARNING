@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Typography &amp; Units</title>
+  <style>
+    /* root font-size for rem calculations (1rem = 16px by default) */
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 740px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    /* typography styles */
+    .serif-quote {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      letter-spacing: 0.5px;
+      border-left: 3px solid #555;
+      padding-left: 12px;
+    }
+
+    .uppercase-label {
+      text-transform: uppercase;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+      color: #475569;
+    }
+
+    .strike-link {
+      text-decoration: none;
+      color: #2563eb;
+    }
+
+    /* units demo */
+    .unit-box {
+      background-color: #e0f2fe;
+      border: 1px solid #0284c7;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+    }
+
+    .px-box { width: 250px; }
+    .percent-box { width: 60%; }
+    .vw-box { width: 45vw; }
+
+    /* em depends on parent font-size, rem depends on root html */
+    .parent-20 {
+      font-size: 20px;
+      border: 1px dashed #999;
+      padding: 10px;
+    }
+    .child-em { font-size: 1.5em; }   /* 1.5 * 20px = 30px */
+    .child-rem { font-size: 1.5rem; } /* 1.5 * 16px = 24px */
+  </style>
+</head>
+<body>
+  <h1>CSS Typography &amp; Units</h1>
+  <p class="uppercase-label">Day 3 Styling Practice</p>
+
+  <p class="serif-quote">
+    "Good typography makes even a plain black-and-white page easy to read."
+  </p>
+
+  <p>
+    Testing font properties like <code>font-family</code>, <code>line-height</code>,
+    <code>letter-spacing</code>, and removing underlines using <code>text-decoration: none</code>
+    on <a href="#" class="strike-link">this link</a>.
+  </p>
+
+  <hr>
+
+  <h2>1. Width Units (px, %, vw)</h2>
+  <div class="unit-box px-box">Fixed width: <code>250px</code></div>
+  <div class="unit-box percent-box">Relative to parent: <code>60%</code></div>
+  <div class="unit-box vw-box">Relative to viewport width: <code>45vw</code></div>
+
+  <h2>2. Font Units (em vs rem)</h2>
+  <div class="parent-20">
+    Parent text is <code>20px</code>.
+    <p class="child-em">This uses <code>1.5em</code> (1.5 &times; 20px = 30px).</p>
+    <p class="child-rem">This uses <code>1.5rem</code> (1.5 &times; 16px root = 24px).</p>
+  </div>
+</body>
+</html>

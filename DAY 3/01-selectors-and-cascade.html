@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Practice</title>
+  <style>
+    /* element selector */
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 20px auto;
+      line-height: 1.5;
+    }
+
+    /* group selector */
+    h1, h2 {
+      color: #1e3a8a;
+    }
+
+    /* id selector */
+    #main-heading {
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 6px;
+    }
+
+    /* class selector */
+    .note {
+      background-color: #fef9c3;
+      padding: 10px;
+      border-left: 4px solid #eab308;
+    }
+
+    /* descendant selector */
+    .card p {
+      color: #374151;
+    }
+
+    .card {
+      border: 1px solid #cbd5e1;
+      padding: 12px;
+      margin-top: 12px;
+    }
+
+    /* pseudo-class */
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #dc2626;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="main-heading">Day 3: CSS Selectors Basics</h1>
+  <p>Started CSS today. Testing how element, class, ID, group, and hover selectors target HTML tags.</p>
+
+  <!-- inline CSS example -->
+  <p style="color: green;">This single line uses inline CSS (style attribute directly on the tag).</p>
+
+  <p class="note">
+    This paragraph uses the <code>.note</code> class so I can reuse this yellow highlight style anywhere.
+  </p>
+
+  <h2>Descendant &amp; Hover Selectors</h2>
+  <div class="card">
+    <p>This paragraph is inside a <code>.card</code> div, styled using <code>.card p</code>.</p>
+    <p>Hover over this link to see <code>a:hover</code> in action: <a href="#">Practice Link</a></p>
+  </div>
+</body>
+</html>

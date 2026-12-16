@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Specificity &amp; Cascade</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 20px auto;
+      line-height: 1.5;
+    }
+
+    /* cascade: later rule wins if specificity is same */
+    .cascade-demo {
+      color: blue;
+    }
+    .cascade-demo {
+      color: darkorange;
+    }
+
+    /* specificity order: element < class < id */
+    p {
+      color: gray;
+    }
+
+    .highlight {
+      color: green;
+    }
+
+    #winner {
+      color: crimson;
+      font-weight: bold;
+    }
+
+    /* combined selector (class + element = 0,1,1) beats single class (0,1,0) */
+    .box p {
+      background-color: #dbeafe;
+      padding: 8px;
+    }
+
+    .plain-bg {
+      background-color: #fee2e2;
+    }
+
+    /* !important overrides normal rules (best to avoid unless needed) */
+    .forced {
+      color: purple !important;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Specificity &amp; Cascade</h1>
+  <p>Testing which CSS rule wins when multiple rules target the same element.</p>
+
+  <hr>
+
+  <h2>1. Cascade (Same Specificity)</h2>
+  <p class="cascade-demo">
+    Both rules used <code>.cascade-demo</code>, so the second one (dark orange) won.
+  </p>
+
+  <h2>2. Element vs Class vs ID</h2>
+  <p>Only <code>p</code> selector applied here (gray).</p>
+  <p class="highlight">Here <code>.highlight</code> beats <code>p</code> (green).</p>
+  <p id="winner" class="highlight">Here <code>#winner</code> beats both <code>.highlight</code> and <code>p</code> (crimson).</p>
+  <p id="winner" class="highlight" style="color: teal;">
+    Inline style beats even the ID selector (teal)!
+  </p>
+
+  <h2>3. Combined Selector vs Single Class</h2>
+  <div class="box">
+    <p class="plain-bg">
+      <code>.box p</code> (blue background) beats <code>.plain-bg</code> (red) because it is more specific.
+    </p>
+  </div>
+
+  <h2>4. Using !important</h2>
+  <p id="winner" class="forced" style="color: teal;">
+    Even inline teal lost here because <code>.forced</code> has <code>!important</code> (purple).
+  </p>
+</body>
+</html>
